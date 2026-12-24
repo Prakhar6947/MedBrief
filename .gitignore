@@ -47,3 +47,16 @@ htmlcov/
 # Local database files
 database.db
 *.db
+# Keep safe env templates tracked
+!.env.example
+!**/.env.example
+
+# Additional Python, env, key & OS artifacts
+.env.local
+.env.*.local
+.venv/
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+Thumbs.db
